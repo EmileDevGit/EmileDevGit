@@ -20,7 +20,7 @@
       },
       {
         "slug": "py",
-        "lastSignal": 109
+        "lastSignal": 0
       },
       {
         "slug": "kotlin",
@@ -66,7 +66,7 @@
     "ranked": [
       {
         "slug": "docker",
-        "lastSignal": 4563
+        "lastSignal": 3929
       },
       {
         "slug": "postgres",
@@ -86,5 +86,5 @@
       }
     ]
   },
-  "lastRunAt": "2026-12-01T20:07:22.831Z"
+  "lastRunAt": "2027-01-01T10:27:54.097Z"
 }
